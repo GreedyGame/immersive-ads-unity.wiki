@@ -10,7 +10,7 @@ Native Ad holder communicates with Native Ad Manager to send and receive ads req
 |  **AdID** | The Ad Id to use for loading Ad.
 | **AdTag**| This tag can be used to identify Ad placement and track log events.
 | **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
-| **AdDisplay**| Reference to the NativeAdDisplayHandler component which will show the ad once it is loaded.
+| **AdDisplay**| Reference to the [NativeAdDisplayHandler ](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler)component which will show the ad once it is loaded.
 | **Canvas**| Reference to the parent canvas component.
 | **AutoFetch**| If turned on the Ad will load automatically. (⚠️ This may decrease your ad show rate).
 |**TriggerOnCollisionWithTag**| The game object tag that will send an Ad request after the collision if Auto Fetch is off.
