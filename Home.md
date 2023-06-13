@@ -4,7 +4,7 @@ Whether you're an indie developer or part of a larger studio, the Native Ads Plu
 
 # Components
 
-1. **Native Ad Manager** 
-2. **NativeAdHolder** 
-3. **NativeAdDisplayHandler** 
-4. **NativeAdStatusVisualiser** 
+1. **[Native Ad Manager](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdManager)** 
+2. **[NativeAdHolder](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdHolder)** 
+3. **[NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler)** 
+4. **[NativeAdStatusVisualiser](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdStatusVisualiser)** 
