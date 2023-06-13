@@ -1,0 +1,48 @@
+![image](https://github.com/greedy-naved/test/assets/98257601/1a6d929a-4f5b-4b9c-bde0-b635789d0869)
+
+The Native Ad Manager handles all the requests and responses for the Native ads. It is a singleton component that can be accessed from anywhere. Naive ads won't work if this component is missing from the scene.
+
+## Properties
+
+| Name  | Description |
+| ------------- | ------------- |
+|  **UseTestMode** | Toggles test ads that use test Ad IDs instead of live Ad IDs. All the logs would be visible in the console if test mode is on.
+| **EnablePluginLogsInRelease**| Forcefully enable logs if test mode is off.
+| **DontDestroyOnSceneChange**| Do not destroy the Native Ad Manager instance Object when loading a new scene.
+| **PreCachedAdUnitID**| Ad ID to use for precaching the Ads.
+| **PreCachedAdsCount**| The number of Ads to precache (⚠️ May reduce show rate if the value is high).
+| **UseAdaptiveColorDetection**| If turned on the background color of the Ad Icon image is adjusted so that the icon image is always visible. For example, If the ad icon image is white then the background color is adjusted to black so that the Ad icon image is always visible. (⚠️ This has some impact on performance).
+|**ADMOB_NATIVE_TEST_ID**| Admob test Ad Id for testing native ads.
+
+## Events
+
+| Name  | Description |
+| ------------- | ------------- |
+| LogHandler| Action Raised when there is any log from ad components.
+
+## LogHandler
+
+Action Raised when there is any log from ad components.
+
+```
+using UnityEngine;
+using PubScale.SdkOne.NativeAds;
+public class LogTest : MonoBehaviour
+{   
+    
+    void Start()
+    {
+        NativeAdManager.LogHandler += NativeAdManager_LogHandler;
+
+    }
+    private void OnDestroy()
+    {
+        NativeAdManager.LogHandler -= NativeAdManager_LogHandler;
+
+    }
+    private void NativeAdManager_LogHandler(string obj)
+    {
+        Debug.Log(obj);
+    }
+}
+```
