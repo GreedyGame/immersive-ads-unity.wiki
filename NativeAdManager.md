@@ -18,7 +18,7 @@ The Native Ad Manager handles all the requests and responses for the Native ads.
 
 | Name  | Description |
 | ------------- | ------------- |
-| LogHandler| Action Raised when there is any log from ad components.
+| **[LogHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdManager#loghandler)**| Action Raised when there is any log from ad components.
 
 ## LogHandler
 
