@@ -40,9 +40,9 @@ public class LogTest : MonoBehaviour
         NativeAdManager.LogHandler -= NativeAdManager_LogHandler;
 
     }
-    private void NativeAdManager_LogHandler(string obj)
+   private void NativeAdManager_LogHandler(string eventName,NativeAdHolder holderRef)
     {
-        Debug.Log(obj);
+        Debug.Log(eventName);
     }
 }
 ```
