@@ -1,4 +1,5 @@
-![image](https://github.com/greedy-naved/test/assets/98257601/f5878fb2-9a0f-4f9f-a365-b0d7f84c692a)
+![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/98257601/7a958773-f72d-4d5a-8f4a-f0ee2f6b13fc)
+
 
 In test mode this component visualizes the impression, click and Ad failed events
 
