@@ -1,4 +1,5 @@
-![image](https://github.com/greedy-naved/test/assets/98257601/56bfdd06-1211-4b9e-a3c1-0e3f230e153a)
+![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/98257601/dfd027cb-deea-438d-aeb4-3bb3a7db5f7b)
+
 
 This component takes a native Ad from the **Native Ad Holder** and displays it. It handles how the Ad looks.
 
@@ -6,8 +7,7 @@ This component takes a native Ad from the **Native Ad Holder** and displays it. 
 
 | Name  | Description |
 | ------------- | ------------- |
-|  **Holder** | Reference to the parent transform that holds all the components.
-| **adIconImgHolder**| Reference to the background image component that holds the Ad Icon Image .
+| **adIconImgHolder**| Reference to the background image component that holds the Ad Icon Image.
 | **adIconImg**| Reference to the image component that renders the Ad Icon graphic. 
 | **adChoicesImg**| Reference to the image component that renders the Ad choices graphic. 
 | **imageTextures**|  Reference to the image component that renders the Ad media graphic. 
@@ -17,8 +17,11 @@ This component takes a native Ad from the **Native Ad Holder** and displays it. 
 |**bodyTxt**| Reference to the TextMeshProUGUI component that renders the Ad body text.
 |**priceTxt**| Reference to the TextMeshProUGUI component that renders the Ad price text.
 |**storeTxt**| Reference to the TextMeshProUGUI component that renders the Ad store text.
+|**starTypeVisuals**| The parent transform that holds starRatingStroke and starRatingFill.
 |**starRatingStroke**| Reference to the Image component that renders the outline for the star rating of the Ad product.
 |**starRatingFill**| Reference to the Image component that renders the fill for the star rating of the Ad product.
+|**starTypeText**| The parent transform that holds starRatingTxt component.
+|**starRatingTxt**| Reference to the TextMeshProUGUI component that renders the Ad star rating text.
 |**AdIconDarkBgTint**| The dark tint color value to use for **AdIconImgHolder** component if the **AdIconImg** is light.
 |**AdIconLightBgTint**| The light tint color value to use for **AdIconImgHolder** component if the **AdIconImg** is dark.
 
@@ -29,6 +32,7 @@ All these methods can be overloaded
 | Name  | Description |
 | ------------- | ------------- |
 | **FillAndRegister**| Fills the individual Ad component according to the availability and registers them for click and impression detection.
+| **FindBackgroundColor**| Finds the background color for the provided Texture2D and assigns the color to the provided Image.
 
 ## Companion Display
 
