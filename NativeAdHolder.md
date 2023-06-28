@@ -1,4 +1,5 @@
-![image](https://github.com/greedy-naved/test/assets/98257601/d79a88a3-daf1-4269-adb0-eb85efc31c73)
+![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/98257601/7a15c7ea-624a-420e-8054-35b805ab8dd5)
+
 
 Native Ad holder communicates with Native Ad Manager to send and receive ads requests. It handles how and when to load Ads.
 
@@ -7,12 +8,15 @@ Native Ad holder communicates with Native Ad Manager to send and receive ads req
 
 | Name  | Description |
 | ------------- | ------------- |
-|  **AdID** | The Ad Id to use for loading Ad.
 | **AdTag**| This tag can be used to identify Ad placement and track log events.
 | **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
-| **AdDisplay**| Reference to the [NativeAdDisplayHandler ](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler)component which will show the ad once it is loaded.
+| **AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will show the ad once it is loaded.
+| **LandscapeAdFormats**| List of NativeAdDisplayHandler component which supports Landscape media Ad formats.
+| **PortraitAdFormats**| List of NativeAdDisplayHandler component which supports Portrait media Ad formats.
+| **NonMediaType**| List of NativeAdDisplayHandler component which supports Ad formats without any media.
 | **Canvas**| Reference to the parent canvas component.
 | **AutoFetch**| If turned on the Ad will load automatically. (⚠️ This may decrease your ad show rate).
+|**TriggerFetchWithCollider**| If enabled Ad will only load when a collider with the "TriggerOnCollisionWithTag" tag enters inside the bounds of the attached collider component.
 |**TriggerOnCollisionWithTag**| The game object tag that will send an Ad request after the collision if Auto Fetch is off.
 |**UsePreCachedAds**| If turned on pre-cached Ads from the Native Ad Manager will be used to fulfill the Ad request.
 |**RefreshDelay**| The time delay between two new Ad requests after the impression is registered.
