@@ -43,5 +43,5 @@ All these methods can be overloaded
 | Name  | Description |
 | ------------- | ------------- |
 | **FetchAd**| Generates request for a new Ad.
-| **DisableAd**| Switch between the Ad loading state and the Ad filled state.(⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection)
+| **DisableAd**| Switch between the Ad loading state and the Ad filled state.(⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection). <br><br> The AdDisplayHandler is disabled and the placeholder object is activated.
 | **StopRefresh**| Stops the Ad unit refresh calls.
