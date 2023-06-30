@@ -1,8 +1,6 @@
-![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/130293356/afb2fae8-50a7-435d-aa54-10601753ef29)
-
-
 Native Ad Holders communicate with the Native Ad Manager to send ad requests and receive ad fills. It handles how and when to load Ads.
 
+![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/130293356/afb2fae8-50a7-435d-aa54-10601753ef29)
 
 ## Properties
 
