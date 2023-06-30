@@ -14,6 +14,8 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | **PortraitAdFormats**| List of NativeAdDisplayHandler component which supports Portrait media Ad formats.
 | **NonMediaType**| List of NativeAdDisplayHandler component which supports Ad formats without any media.
 ||
+||
+||
 | **Canvas**| Reference to the parent canvas component.
 | **AutoFetch**| If enabled, the Ad will automatically be requested in OnEnable for the Game Object
 |**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component.
