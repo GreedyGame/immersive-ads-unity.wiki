@@ -1,14 +1,14 @@
 ![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/130293356/afb2fae8-50a7-435d-aa54-10601753ef29)
 
 
-Native Ad holder communicates with Native Ad Manager to send and receive ads requests. It handles how and when to load Ads.
+Native Ad Holders communicate with the Native Ad Manager to send ad requests and receive ad fills. It handles how and when to load Ads.
 
 
 ## Properties
 
 | Name  | Description |
 | ------------- | ------------- |
-| **AdTag**| This tag can be used to identify Ad placement and track log events.
+| **AdTag**| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.
 | **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
 | **AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will show the ad once it is loaded.
 | **LandscapeAdFormats**| List of NativeAdDisplayHandler component which supports Landscape media Ad formats.
