@@ -1,27 +1,42 @@
+This component takes a native Ad from the **Native Ad Holder** and displays it. It handles presentation and decides how the Ad looks.
+
 ![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/98257601/dfd027cb-deea-438d-aeb4-3bb3a7db5f7b)
-
-
-This component takes a native Ad from the **Native Ad Holder** and displays it. It handles how the Ad looks.
 
 ## Properties
 
 | Name  | Description |
 | ------------- | ------------- |
-| **adIconImgHolder**| Reference to the background image component that holds the Ad Icon Image.
-| **adIconImg**| Reference to the image component that renders the Ad Icon graphic. 
-| **adChoicesImg**| Reference to the image component that renders the Ad choices graphic. 
-| **imageTextures**|  Reference to the image component that renders the Ad media graphic. 
+||
+||**REQUIRED AD FIELDS**|
+||
 | **adHeadlineTxt**|  Reference to the TextMeshProUGUI component that renders the Ad headline text.
+| **adChoicesImg**| Reference to the Image component that renders the [Ad Choices](https://youradchoices.com/) graphic. 
+||
+||**OPTIONAL IMAGE ELEMENTS**|
+||
+| **adIconImg**| Reference to the Image component that renders the Ad Icon graphic **(Advertiser Logo)**. 
+| **adIconImgHolder**| Reference to the background Image component that holds the Ad Icon Image **(Logo Background)**.
+| **imageTextures**|  Reference to the Image component that renders the Ad media graphic **(Advertiser Product Image)**. 
+||
+||**OPTIONAL TEXT ELEMENTS**|
+||
 |**adCallToActionTxt**| Reference to the TextMeshProUGUI component that renders the Ad call to action text.
 |**adAdvertiserTxt**| Reference to the TextMeshProUGUI component that renders the Ad advertiser text.
 |**bodyTxt**| Reference to the TextMeshProUGUI component that renders the Ad body text.
 |**priceTxt**| Reference to the TextMeshProUGUI component that renders the Ad price text.
 |**storeTxt**| Reference to the TextMeshProUGUI component that renders the Ad store text.
-|**starTypeVisuals**| The parent transform that holds starRatingStroke and starRatingFill.
+||
+||**OPTIONAL STAR RATINGS DISPLAY**|
+||
+|**starTypeText**| The parent transform that holds the child starRatingTxt with text display.
+|**starRatingTxt**| Reference to the TextMeshProUGUI component that renders the Ad star rating text.
+|||
+|**starTypeVisuals**| The parent transform that holds the child starRatingStroke and starRatingFill transforms.
 |**starRatingStroke**| Reference to the Image component that renders the outline for the star rating of the Ad product.
 |**starRatingFill**| Reference to the Image component that renders the fill for the star rating of the Ad product.
-|**starTypeText**| The parent transform that holds starRatingTxt component.
-|**starRatingTxt**| Reference to the TextMeshProUGUI component that renders the Ad star rating text.
+||
+||**VISUAL CUSTOMIZATION**|
+||
 |**AdIconDarkBgTint**| The dark tint color value to use for **AdIconImgHolder** component if the **AdIconImg** is light.
 |**AdIconLightBgTint**| The light tint color value to use for **AdIconImgHolder** component if the **AdIconImg** is dark.
 
