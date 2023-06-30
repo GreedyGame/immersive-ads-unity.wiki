@@ -28,20 +28,21 @@ Action is Raised when there is any log from ad components.
 ```
 using UnityEngine;
 using PubScale.SdkOne.NativeAds;
+
 public class LogTest : MonoBehaviour
 {   
     
     void Start()
     {
         NativeAdManager.LogHandler += NativeAdManager_LogHandler;
-
     }
+
     private void OnDestroy()
     {
         NativeAdManager.LogHandler -= NativeAdManager_LogHandler;
-
     }
-   private void NativeAdManager_LogHandler(string eventName,NativeAdHolder holderRef)
+
+    private void NativeAdManager_LogHandler(string eventName,NativeAdHolder holderRef)
     {
         Debug.Log(eventName);
     }
