@@ -18,8 +18,8 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | **AutoFetch**| If enabled, the Ad will automatically be requested in OnEnable for the Game Object
 |**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component.
 |**TriggerOnCollisionWithTag**| The game object tag that will trigger the Ad request if TriggerFetchWithCollider is enabled
-|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the Native Ad Manager. Make sure to enable Pre-Cached ads in the NativeAdManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time.
-|**RefreshDelay**| The Native Ad Holder makes a new ad request using this value after an impression is registered on the current ad displayed.
+|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the Native Ad Manager. Make sure to enable Pre-Cached ads in the NativeAdManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests.
+|**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed.
 
 
 ## Events
@@ -40,7 +40,6 @@ All these methods can be overloaded
 
 | Name  | Description |
 | ------------- | ------------- |
-| **InitAd**| Registers the Ad unit with the Native Ad manager and activates the loading state.
 | **FetchAd**| Generates request for a new Ad.
 | **DisableAd**| Switch between the Ad loading state and the Ad filled state.(⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection)
 | **StopRefresh**| Stops the Ad unit refresh calls.
