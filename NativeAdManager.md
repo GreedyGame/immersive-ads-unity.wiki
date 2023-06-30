@@ -7,13 +7,12 @@ The Native Ad Manager handles all the requests and responses for the Native ads.
 
 | Name  | Description |
 | ------------- | ------------- |
-|  **UseTestMode** | Toggles test ads that use test Ad IDs instead of live Ad IDs. All the logs would be visible in the console if test mode is on.
-| **EnablePluginLogsInRelease**| Forcefully enable logs if test mode is off.
-| **FallbackAdID**| The Ad id to use in case there is a delay in response from the demand server.
+|  **UseTestMode** | Toggles test ads that use test Ad IDs instead of live Ad IDs. All the plugin logs will be visible in the console if test mode is on.
+| **EnablePluginLogsInRelease**| Force enable logs if test mode is off.
+| **FallbackAdID**| The Ad id to use in case there is a delay in response from our Ad Config server.
 | **DontDestroyOnSceneChange**| Do not destroy the Native Ad Manager instance Object when loading a new scene.
-| **PreCachedAdUnitID**| Ad ID to use for precaching the Ads.
-| **PreCachedAdsCount**| The number of Ads to precache (⚠️ May reduce show rate if the value is high).
-| **UseAdaptiveColorDetection**| If turned on the background color of the Ad Icon image is adjusted so that the icon image is always visible. For example, If the ad icon image is white then the background color is adjusted to black so that the Ad icon image is always visible. (⚠️ This has some impact on performance).
+| **PreCachedAdsCount**| The number of Ads to precache (⚠️ Avoid caching more ads than your game needs. It will affect Ad Show Rate).
+| **UseAdaptiveColorDetection**| If turned on, the color of the Ad Icon background image is adjusted so that the Ad Icon (Brand Logo) image is always visible. For example, If the ad icon image is white then the background color is adjusted to black so that the Ad Icon image is always visible.
 |**ADMOB_NATIVE_TEST_ID**| Admob test Ad Id for testing native ads.
 
 ## Events
@@ -24,7 +23,7 @@ The Native Ad Manager handles all the requests and responses for the Native ads.
 
 ## LogHandler
 
-Action Raised when there is any log from ad components.
+Action is Raised when there is any log from ad components.
 
 ```
 using UnityEngine;
