@@ -15,11 +15,11 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | **NonMediaType**| List of NativeAdDisplayHandler component which supports Ad formats without any media.
 ||
 | **Canvas**| Reference to the parent canvas component.
-| **AutoFetch**| If turned on the Ad will load automatically in OnEnable.
-|**TriggerFetchWithCollider**| If enabled Ad will only load when a collider with a certain tag enters inside the bounds of the attached collider component.
-|**TriggerOnCollisionWithTag**| The game object tag that will send an Ad request after the collision if Auto Fetch is off.
-|**UsePreCachedAds**| If turned on pre-cached Ads from the Native Ad Manager will be used to fulfill the Ad request.
-|**RefreshDelay**| The time delay between two new Ad requests after the impression is registered.
+| **AutoFetch**| If enabled, the Ad will automatically be requested in OnEnable for the Game Object
+|**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component.
+|**TriggerOnCollisionWithTag**| The game object tag that will trigger the Ad request if TriggerFetchWithCollider is enabled
+|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the Native Ad Manager. Make sure to enable Pre-Cached ads in the NativeAdManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time.
+|**RefreshDelay**| The Native Ad Holder makes a new ad request using this value after an impression is registered on the current ad displayed.
 
 
 ## Events
