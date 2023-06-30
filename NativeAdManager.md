@@ -1,5 +1,5 @@
-![image (2)](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/98257601/ef09f10c-74d4-46b5-b1c0-1fc57c655521)
 
+![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/130293356/a0a1e326-8ac2-4a48-894a-155710e283a2)
 
 The Native Ad Manager handles all the requests and responses for the Native ads. It is a singleton component that can be accessed from anywhere. Naive ads won't work if this component is missing from the scene.
 
