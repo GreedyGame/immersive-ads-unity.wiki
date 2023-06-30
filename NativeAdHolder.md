@@ -10,8 +10,8 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
 | **AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
 |MORE FORMATS (Optional) | You can add more display variations. At runtime, the plugin selects the best variant based on the ad received. |
-| **LandscapeAdFormats**| List of NativeAdDisplayHandlers tailored for Ads with a Landscape Product image.
-| **PortraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait Product image.
+| **LandscapeAdFormats**| List of NativeAdDisplayHandlers tailored for Ads with a Landscape product image.
+| **PortraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait product image.
 | **NonMediaType**| List of NativeAdDisplayHandler which handles cases when the advertisement does not have a product image.
 ||
 ||
