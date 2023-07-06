@@ -23,7 +23,7 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 |**TriggerOnCollisionWithTag**| The game object Tag that will trigger the Ad request if TriggerFetchWithCollider is enabled|
 ||
 ||
-|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the Native Ad Manager. Make sure to enable Pre-Cached ads in the NativeAdManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests. <br><br> Even when using pre-cached Ads you still have to use one of the Ad Fetch mechanisms stated above (or invoke FetchAd() manually from another script) to Make the Ad Request. |
+|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the Native Ad Manager. Make sure to enable Pre-Cached ads in the NativeAdManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests. <br><br> Note: Even when using pre-cached ads you still have to use one of the Ad Fetch mechanisms stated above (or invoke FetchAd() manually from another script) to trigger the Ad Request. |
 ||
 |**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed.
 
@@ -47,5 +47,5 @@ All these methods can be overloaded
 | Name  | Description |
 | ------------- | ------------- |
 | **FetchAd**| Generates request for a new Ad.
-| **DisableAd**| Switch between the Ad loading state and the Ad filled state.(⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection). <br><br> The AdDisplayHandler is disabled and the placeholder object is activated.
+| **DisableAd**| Switch between the Ad loading state and the Ad filled state. (⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection). <br><br> The AdDisplayHandler is disabled and the placeholder object is activated.
 | **StopRefresh**| Stops the Ad unit refresh calls.
