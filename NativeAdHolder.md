@@ -6,7 +6,8 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 
 | Name  | Description |
 | ------------- | ------------- |
-| **AdTag**| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.
+| **AdTag**| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.|
+||
 | **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
 | **AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
 |MORE FORMATS (Optional) | You can add more display variations. At runtime, the plugin selects the best variant based on the ad received. |
@@ -17,9 +18,10 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 ||
 ||
 | **Canvas**| Reference to the parent canvas component.
-| **AutoFetch**| If enabled, the Ad will automatically be requested in OnEnable for the Game Object
-|**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component.
-|**TriggerOnCollisionWithTag**| The game object Tag that will trigger the Ad request if TriggerFetchWithCollider is enabled
+| **AutoFetch**| If enabled, the Ad will automatically be requested in OnEnable for the Game Object|
+|**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component.|
+|**TriggerOnCollisionWithTag**| The game object Tag that will trigger the Ad request if TriggerFetchWithCollider is enabled|
+||
 |**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the Native Ad Manager. Make sure to enable Pre-Cached ads in the NativeAdManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests.
 |**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed.
 
