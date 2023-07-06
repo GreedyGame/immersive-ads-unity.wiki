@@ -4,7 +4,7 @@ The PubScaleManager handles initialization and all the requests and responses fo
 
 | Name  | Description |
 | ------------- | ------------- |
-| **IsInitialized**| Use to check if the PubScaleSDK initialization is complete |
+| **IsInitialized**| Use to check if the PubScale SDK is initialized |
 ||
 
 ## Events
