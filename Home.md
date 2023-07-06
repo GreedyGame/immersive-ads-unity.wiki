@@ -12,7 +12,7 @@ NativeAdStatusVisualiser is a debug component that helps visualizes the impressi
 
 # Components
 
-1. **[PubScaleManager](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdManager)** 
+1. **[PubScaleManager](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/PubScaleManager)** 
 2. **[NativeAdHolder](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdHolder)** 
 3. **[NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler)** 
 4. **[NativeAdStatusVisualiser](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdStatusVisualiser)** 
