@@ -4,7 +4,7 @@ This plugin seamlessly integrates native advertising into your Unity games. It i
 
 # Components
 
-1. **[Native Ad Manager](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdManager)** 
+1. **[PubScaleManager](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdManager)** 
 2. **[NativeAdHolder](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdHolder)** 
 3. **[NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler)** 
 4. **[NativeAdStatusVisualiser](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdStatusVisualiser)** 
