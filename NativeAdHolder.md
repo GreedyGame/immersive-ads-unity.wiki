@@ -23,7 +23,7 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 |**TriggerOnCollisionWithTag**| The game object Tag that will trigger the Ad request if TriggerFetchWithCollider is enabled|
 ||
 ||
-|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the PubScaleManager. Make sure to enable Pre-Cached ads in the PubScaleManager and set an appropriate ad count. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests. <br><br> Note: Even when using pre-cached ads you still have to use one of the Ad Fetch mechanisms stated above (or invoke FetchAd() manually from another script) to trigger the Ad Request. |
+|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the PubScaleManager. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests. <br><br> Note: Even when using pre-cached ads you still have to use one of the Ad Fetch mechanisms stated above (or invoke FetchAd() manually from another script) to trigger the Ad Request. |
 ||
 |**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed.
 
