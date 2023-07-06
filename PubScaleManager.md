@@ -1,4 +1,4 @@
-The Native Ad Manager handles initialization and all the requests and responses for Native ads. It is a singleton component that can be accessed from anywhere. Native ads won't work if this component is missing from the scene.
+The PubScaleManager handles initialization and all the requests and responses for Native ads. It is a singleton component that can be accessed from anywhere. Native ads won't work if this component is missing from the scene.
 
 ## Properties
 
