@@ -28,10 +28,8 @@ This component takes a native Ad from the **Native Ad Holder** and displays it. 
 ||
 ||**OPTIONAL STAR RATINGS DISPLAY**|
 ||
-|**starTypeText**| The parent transform that holds the child starRatingTxt with text display.
 |**starRatingTxt**| Reference to the TextMeshProUGUI component that renders the Ad star rating text.
 |||
-|**starTypeVisuals**| The parent transform that holds the child starRatingStroke and starRatingFill transforms.
 |**starRatingStroke**| Reference to the Image component that renders the outline for the star rating of the Ad product.
 |**starRatingFill**| Reference to the Image component that renders the fill for the star rating of the Ad product.
 ||
