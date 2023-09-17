@@ -35,12 +35,12 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 
 | Name  | Description |
 | ------------- | ------------- |
+| **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
 | **Event_OnNativeAdActive**| Action Raised when any **NativeAdHolder** component gets activated in the scene.
 | **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component recieves its Ad fill request.
 | **Event_AdFailed**| Action Raised when the referenced **NativeAdHolder** component was unable complete the Ad fill request.
 | **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
 | **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
-| **Event_AdRefresh**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
 
 
 ## Public Methods
