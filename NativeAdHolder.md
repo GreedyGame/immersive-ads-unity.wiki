@@ -7,7 +7,7 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | Name  | Description |
 | ------------- | ------------- |
 | **AdTag**| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.|
-| **UsePriorityCache** </n> Is On Screen For Time| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.|
+| **UsePriorityCache** <br> Is On Screen For Time| Check this to give ad placement priority in the caching system.|
 
 ||
 | **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
