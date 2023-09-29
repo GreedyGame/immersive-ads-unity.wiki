@@ -41,6 +41,7 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | **Event_AdFailed**| Action Raised when the referenced **NativeAdHolder** component was unable complete the Ad fill request.
 | **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
 | **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
+| **Event_AllRetryAttemptsFailed**| Action Raised when the referenced **NativeAdHolder** all retry attempts for Ad fill is exhausted.
 
 
 ## Public Methods
