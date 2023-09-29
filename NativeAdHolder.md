@@ -27,7 +27,7 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 ||If both the above are deselected, the Ad Holder expects you to invoke FetchAd() manually from another script |
 ||
 ||
-|**UsePreCachedAds**| If enabled, the Native Ad Holder will use pre-cached Ads from the PubScaleManager. Recommended for ad placements that have short on-screen time. <br><br> This option has a higher runtime memory footprint compared to the Native Ad Holder making its own Ad Requests. <br><br> Note: Even when using pre-cached ads you still have to use one of the Ad Fetch mechanisms stated above (or invoke FetchAd() manually from another script) to trigger the request to PubScaleManager. |
+|**Retries**| Number of Retries if Ad request fails |
 ||
 |**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed. The recommended value is 30s after an impression. |
 
