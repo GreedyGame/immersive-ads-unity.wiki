@@ -1,6 +1,6 @@
 This component takes a native Ad from the **Native Ad Holder** and displays it. It handles presentation and decides how the Ad looks.
 
-![image](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/98257601/dfd027cb-deea-438d-aeb4-3bb3a7db5f7b)
+![NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/130293356/a1ac9bd4-a218-4b5d-b020-6af8ebd33ec7)
 
 ## Properties
 
