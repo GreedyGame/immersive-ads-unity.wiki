@@ -8,6 +8,7 @@ This component takes a native Ad from the **Native Ad Holder** and displays it. 
 | ------------- | ------------- |
 ||
 ||**REQUIRED AD FIELDS**|
+| DisplayTemplateID | An ID we use to identify a specific ad presentation template |
 ||
 | **adHeadlineTxt**|  Reference to the TextMeshProUGUI component that renders the Ad headline text.
 | **adChoicesImg**| Reference to the Image component that renders the [Ad Choices](https://youradchoices.com/) graphic. 
