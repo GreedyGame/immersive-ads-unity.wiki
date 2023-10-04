@@ -5,6 +5,7 @@ The PubScaleManager handles initialization and all the requests and responses fo
 | Name  | Description |
 | ------------- | ------------- |
 | **IsInitialized**| Use to check if the PubScale SDK is initialized |
+| **HasDemandConfig**| Use to check if Ad Config from our server has been received |
 ||
 
 ## Events
@@ -21,7 +22,7 @@ Action is Raised when there is any log from ad components.
 using UnityEngine;
 using PubScale.SdkOne.NativeAds;
 
-public class LogTest : MonoBehaviour
+public class LogTest: MonoBehaviour
 {   
     
     void Start()
