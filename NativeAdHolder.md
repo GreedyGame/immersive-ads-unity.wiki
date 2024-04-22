@@ -39,10 +39,9 @@ Native Ad Holders communicate with the Native Ad Manager to send ad requests and
 | **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
 | **Event_OnNativeAdActive**| Action Raised when any **NativeAdHolder** component gets activated in the scene.
 | **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component recieves its Ad fill request.
-| **Event_AdFailed**| Action Raised when the referenced **NativeAdHolder** component was unable complete the Ad fill request.
 | **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
 | **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
-| **Event_AllRetryAttemptsFailed**| Action Raised when the referenced **NativeAdHolder** all retry attempts for Ad fill is exhausted.
+| **Event_OnAdPaid**| Action Raised when the impression level revenue is available.
 
 ** Please make sure to subscribe to Event_AdRequest in the Awake() callback to not miss the Auto-Fetch ad requests that is triggered in OnEnable() **
 
