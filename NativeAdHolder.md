@@ -8,8 +8,9 @@ Native Ad Holders communicate with the PubScaleManager to send ad requests and r
 | ------------- | ------------- |
 | **AdTag**| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.|
 ||
-| **Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
-| **AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
+|**Canvas**| Reference to the parent canvas component.|
+|**Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
+|**AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
 |MORE FORMATS (Optional) | You can add more display variations. At runtime, the plugin selects the best variant based on the ad received. |
 | **LandscapeAdFormats**| List of NativeAdDisplayHandlers tailored for Ads with a Landscape product image.
 | **PortraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait product image.
@@ -17,30 +18,15 @@ Native Ad Holders communicate with the PubScaleManager to send ad requests and r
 ||
 ||
 ||
-| **Canvas**| Reference to the parent canvas component.|
-||
 || AD FETCH OPTIONS|
 | **AutoFetch**| If enabled, the Ad will automatically be requested in OnEnable for the Game Object|
-|**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component.|
+|**TriggerFetchWithCollider**| If enabled, the Ad request will be made when a collider with a certain tag enters inside the bounds of the attached collider component. Make sure the IsTrigger is checked for the collider|
 |**TriggerOnCollisionWithTag**| The game object Tag that will trigger the Ad request if TriggerFetchWithCollider is enabled|
 ||If both the above are deselected, the Ad Holder expects you to invoke FetchAd() manually from another script |
 ||
 ||
 |**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed. The recommended value is 30s after an impression. |
 
-
-## Events
-
-| Name  | Description |
-| ------------- | ------------- |
-| **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
-| **Event_OnNativeAdActive**| Action Raised when any **NativeAdHolder** component gets activated in the scene.
-| **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component recieves its Ad fill request.
-| **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
-| **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
-| **Event_OnAdPaid**| Action Raised when the impression level revenue is available for the current impression.
-
-** Please make sure to subscribe to Event_AdRequest in the Awake() callback to not miss the Auto-Fetch ad requests that is triggered in OnEnable() **
 
 ## Public Methods
 
@@ -51,3 +37,16 @@ All these methods can be overloaded
 | **FetchAd**| Generates request for a new Ad.
 | **DisableAd**| Switch between the Ad loading state and the Ad filled state. (⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection). <br><br> The AdDisplayHandler is disabled and the placeholder object is activated.
 | **StopRefresh**| Stops the Ad unit refresh calls.
+
+## Events
+
+| Name  | Description |
+| ------------- | ------------- |
+| **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
+| **Event_OnNativeAdActive**| Action Raised when any **NativeAdHolder** component gets activated in the scene.
+| **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component receives its Ad fill request.
+| **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
+| **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
+| **Event_OnAdPaid**| Action Raised when the impression level revenue is available for the current impression.
+
+** Please make sure to subscribe to Event_AdRequest in the Awake() callback to not miss the Auto-Fetch ad requests that is triggered in OnEnable() **
