@@ -1,4 +1,4 @@
-Native Ad Holders communicate with the Native Ad Manager to send ad requests and receive ad fills. It is the packaging unit of a single native ad placement in your scene and handles how and when to make Ad requests.
+Native Ad Holders communicate with the PubScaleManager to send ad requests and receive ad fills. It is the packaging unit of a single native ad placement in your scene and handles how and when to make Ad requests.
 
 <img width="537" alt="Native Ad Holder 1 2 8 " src="https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/assets/130293356/2ed4f9a1-efca-4345-9ed0-767cedcc5b29">
 
