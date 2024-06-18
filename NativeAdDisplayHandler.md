@@ -41,7 +41,7 @@ This component takes a native Ad from the **Native Ad Holder** and displays it. 
 
 ## Public Methods
 
-All these methods can be overloaded
+These methods can be overloaded. Make sure to call the base class function in the overloaded function.
 
 | Name  | Description |
 | ------------- | ------------- |
