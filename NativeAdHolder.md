@@ -12,11 +12,12 @@ Native Ad Holders communicate with the PubScaleManager to send ad requests and r
 |**placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
 |**adDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
 |MORE FORMATS (Optional) | You can add more display variations. At runtime, the plugin selects the best variant based on the ad received. |
-| **LandscapeAdFormats**| List of NativeAdDisplayHandlers tailored for Ads with a Landscape product image.
-| **PortraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait product image.
-| **NonMediaType**| List of NativeAdDisplayHandler which handles cases when the advertisement does not have a product image.
+| **landscapeAdFormats**| List of NativeAdDisplayHandlers tailored for Ads with a Landscape product image.
+| **portraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait product image.
+| **nonMediaType**| List of NativeAdDisplayHandler which handles cases when the advertisement does not have a product image.
 ||
 | **UseExtraFormats**| Boolean that tells the SDK to search the extra landscape and portrait formats at runtime when set to true. Otherwise it will use only the default format assigned to adDisplay field.  
+| **AdLoaded**| Boolean that can used to check if an ad has just been loaded. It is reset to false when a new request is made.
 ||
 ||
 ||
@@ -27,7 +28,7 @@ Native Ad Holders communicate with the PubScaleManager to send ad requests and r
 ||If both the above are deselected, the Ad Holder expects you to invoke FetchAd() manually from another script |
 ||
 ||
-|**RefreshDelay**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed. The recommended value is 30s after an impression. |
+|**RefreshRate**| The Native Ad Holder makes a new ad request using this delay value after an impression is registered on the current ad displayed. The recommended value is 30s after an impression. |
 
 
 ## Public Methods
@@ -38,6 +39,10 @@ All these methods can be overloaded
 | ------------- | ------------- |
 | **FetchAd**| Generates request for a new Ad.
 | **DisableAd**| Switch between the Ad loading state and the Ad filled state. (⚠️ Native Ad can register to click events even if they are overlapped by other UI components make sure to call this function with a false argument to disable click detection). <br><br> The AdDisplayHandler is disabled and the placeholder object is activated.
+||
+| **HideAd**| Introduced in 1.4.1. This is a more convenient API built over DisableAd | 
+| **UnHideAd**| Introduced in 1.4.1. This is a more convenient API built over DisableAd that automates some additional checks |
+||
 | **StopRefresh**| Stops the Ad unit refresh calls.
 
 ## Events
@@ -47,6 +52,7 @@ All these methods can be overloaded
 | **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
 | **Event_OnNativeAdActive**| Action Raised when any **NativeAdHolder** component gets activated in the scene.
 | **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component receives its Ad fill request.
+| **Event_AdFailed**| Deprecated API from legacy versions of SDK. Avoid using this event as it will be removed from future versions.
 | **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
 | **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
 | **Event_OnAdPaid**| Action Raised when the impression level revenue is available for the current impression.
