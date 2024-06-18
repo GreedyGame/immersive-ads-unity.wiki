@@ -10,3 +10,4 @@ In test mode this component visualizes the impression, click and Ad failed event
 | **ClickImg**| Reference to the Image component that renders the click status of the referenced Native ad Holder component.
 | **FailedImg**| Reference to the Image component that renders the failed status of the referenced Native ad Holder component.
 | **NativeAdHolder**| Reference to the Native Ad Holder component.
+| **AdTagDisplay**| Shows the ad tag value assigned to the NativeAdHolder.
