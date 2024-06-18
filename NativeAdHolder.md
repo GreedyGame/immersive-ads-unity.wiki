@@ -16,8 +16,8 @@ Native Ad Holders communicate with the PubScaleManager to send ad requests and r
 | **portraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait product image.
 | **nonMediaType**| List of NativeAdDisplayHandler which handles cases when the advertisement does not have a product image.
 ||
-| **UseExtraFormats**| Boolean that tells the SDK to search the extra landscape and portrait formats at runtime when set to true. Otherwise it will use only the default format assigned to adDisplay field.  
-| **AdLoaded**| Boolean that can used to check if an ad has just been loaded. It is reset to false when a new request is made.
+| **UseExtraFormats**| Boolean that tells the SDK to search the extra landscape and portrait formats at runtime when set to true. Otherwise, it will use only the default format assigned to adDisplay field.  
+| **AdLoaded**| Boolean that can used to check if an ad has just been loaded. It is reset to false when a new request to the ad cache is made.
 ||
 ||
 ||
