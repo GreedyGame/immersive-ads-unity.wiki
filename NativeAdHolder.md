@@ -6,15 +6,17 @@ Native Ad Holders communicate with the PubScaleManager to send ad requests and r
 
 | Name  | Description |
 | ------------- | ------------- |
-| **AdTag**| This tag can be used to identify an Ad placement in your game and track log events. Make sure they are unique.|
+| **adTag**| This tag is used to identify an Ad placement in your game to track log events. Make sure they are unique.|
 ||
-|**Canvas**| Reference to the parent canvas component.|
-|**Placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
-|**AdDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
+|**canvas**| Reference to the parent canvas component.|
+|**placeholder**| This game object will be shown before the Ad loads and will get disabled once the ad is loaded.
+|**adDisplay**| Reference to the default [NativeAdDisplayHandler](https://github.com/GreedyGame/sdkone-unity_native_ads_plugin/wiki/NativeAdDisplayHandler) component which will determine how the native ad is shown once it is loaded.
 |MORE FORMATS (Optional) | You can add more display variations. At runtime, the plugin selects the best variant based on the ad received. |
 | **LandscapeAdFormats**| List of NativeAdDisplayHandlers tailored for Ads with a Landscape product image.
 | **PortraitAdFormats**| List of NativeAdDisplayHandler tailored for Ads with a Portrait product image.
 | **NonMediaType**| List of NativeAdDisplayHandler which handles cases when the advertisement does not have a product image.
+||
+| **UseExtraFormats**| Boolean that tells the SDK to search the extra landscape and portrait formats at runtime when set to true. Otherwise it will use only the default format assigned to adDisplay field.  
 ||
 ||
 ||
