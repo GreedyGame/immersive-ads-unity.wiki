@@ -43,8 +43,8 @@ All these methods can be overloaded
 | **HideAd**| Introduced in 1.4.1. This is a more convenient API built over DisableAd | 
 | **UnHideAd**| Introduced in 1.4.1. This is a more convenient API built over DisableAd that automates some additional checks |
 ||
-| **StopRefresh**| Stops the Ad unit refresh calls.
-
+| **StopRefresh**| Stops the Ad unit refresh calls. |
+| **ResetTriggerByColliderAdFetchCondition**| Resets the condition to trigger a FetchAd call when using Collider as trigger |
 ## Events
 
 | Name  | Description |
