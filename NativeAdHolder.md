@@ -49,11 +49,11 @@ All these methods can be overloaded
 
 | Name  | Description |
 | ------------- | ------------- |
-| **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad.
+| **Event_AdRequest**| Action Raised before the referenced **NativeAdHolder** component request for new Ad from the ad cache.
 | **Event_OnNativeAdActive**| Action Raised when any **NativeAdHolder** component gets activated in the scene.
-| **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component receives its Ad fill request.
+| **Event_AdLoaded**| Action Raised when the referenced **NativeAdHolder** component receives its Ad fill from ad cache.
 | **Event_AdFailed**| Deprecated API from legacy versions of SDK. Avoid using this event as it will be removed from future versions.
-| **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers impression for the active Ad.
+| **Event_AdImpression**| Action Raised when the referenced **NativeAdHolder** component registers an impression for the loaded Ad.
 | **Event_AdClicked**| Action Raised when the referenced **NativeAdHolder** component registers click for the active Ad.
 | **Event_OnAdPaid**| Action Raised when the impression level revenue is available for the current impression.
 
